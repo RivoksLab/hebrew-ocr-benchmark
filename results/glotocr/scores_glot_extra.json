@@ -1,0 +1,82 @@
+{
+ "surya_2.5": {
+  "plain": {
+   "n": 100,
+   "CER": 18.7,
+   "CER_nomarks": 14.4,
+   "median": 2.9,
+   "sec_per_line": 8.24
+  },
+  "old": {
+   "n": 100,
+   "CER": 23.0,
+   "CER_nomarks": 18.4,
+   "median": 10.0,
+   "sec_per_line": 28.54
+  }
+ },
+ "qwen3vl_4b": {
+  "plain": {
+   "n": 100,
+   "CER": 38.7,
+   "CER_nomarks": 34.9,
+   "median": 24.1,
+   "sec_per_line": 26.03
+  },
+  "old": {
+   "n": 100,
+   "CER": 43.9,
+   "CER_nomarks": 40.1,
+   "median": 34.5,
+   "sec_per_line": 34.59
+  }
+ },
+ "dots_ocr": {
+  "plain": {
+   "n": 100,
+   "CER": 11.6,
+   "CER_nomarks": 9.4,
+   "median": 2.7,
+   "sec_per_line": 3.03
+  },
+  "old": {
+   "n": 100,
+   "CER": 23.4,
+   "CER_nomarks": 20.6,
+   "median": 11.8,
+   "sec_per_line": 4.51
+  }
+ },
+ "gemma3_4b_ollama_cpu": {
+  "plain": {
+   "n": 3,
+   "CER": 86.9,
+   "CER_nomarks": 86.9,
+   "median": 100.0,
+   "sec_per_line": 253.55
+  },
+  "old": {
+   "n": 2,
+   "CER": 80.9,
+   "CER_nomarks": 80.9,
+   "median": 80.9,
+   "sec_per_line": 247.22
+  }
+ },
+ "gemma3_4b": {
+  "plain": {
+   "n": 100,
+   "CER": 31.6,
+   "CER_nomarks": 26.6,
+   "median": 24.3,
+   "sec_per_line": 8.33
+  },
+  "old": {
+   "n": 100,
+   "CER": 39.8,
+   "CER_nomarks": 36.5,
+   "median": 33.7,
+   "sec_per_line": 8.97
+  }
+ }
+}

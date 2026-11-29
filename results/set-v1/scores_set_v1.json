@@ -1,0 +1,393 @@
+{
+ "pages": {
+  "heb_rivok_2.0": {
+   "n": 9,
+   "pageCER": 1.0413223140495869,
+   "wordF1": 97.19797887000459,
+   "words_found": 97.33210671573137,
+   "per_page": {
+    "invoice": 0.0,
+    "notice": 5.0,
+    "bank": 0.3,
+    "medical": 0.3,
+    "rental": 1.2,
+    "water": 0.0,
+    "news": 0.0,
+    "bostenay_1872_p42": 1.2,
+    "masa_baarav_1922_p4": 0.8
+   }
+  },
+  "ubuntu_heb_fast": {
+   "n": 9,
+   "pageCER": 6.8264462809917354,
+   "wordF1": 86.61778185151238,
+   "words_found": 86.93652253909843,
+   "per_page": {
+    "invoice": 3.9,
+    "notice": 9.8,
+    "bank": 6.5,
+    "medical": 2.3,
+    "rental": 4.2,
+    "water": 0.0,
+    "news": 2.5,
+    "bostenay_1872_p42": 10.4,
+    "masa_baarav_1922_p4": 6.1
+   }
+  },
+  "best_heb": {
+   "n": 9,
+   "pageCER": 6.776859504132231,
+   "wordF1": 86.84931506849314,
+   "words_found": 87.4885004599816,
+   "per_page": {
+    "invoice": 3.9,
+    "notice": 10.1,
+    "bank": 4.9,
+    "medical": 2.6,
+    "rental": 3.9,
+    "water": 0.0,
+    "news": 2.2,
+    "bostenay_1872_p42": 8.9,
+    "masa_baarav_1922_p4": 8.4
+   }
+  },
+  "best_script_heb": {
+   "n": 9,
+   "pageCER": 2.9917355371900825,
+   "wordF1": 90.27522935779817,
+   "words_found": 90.524379024839,
+   "per_page": {
+    "invoice": 3.6,
+    "notice": 5.3,
+    "bank": 1.4,
+    "medical": 1.4,
+    "rental": 2.9,
+    "water": 0.0,
+    "news": 0.8,
+    "bostenay_1872_p42": 4.6,
+    "masa_baarav_1922_p4": 1.9
+   }
+  },
+  "heb_rivok_lite_2.0": {
+   "n": 9,
+   "pageCER": 1.4710743801652892,
+   "wordF1": 97.06422018348623,
+   "words_found": 97.33210671573137,
+   "per_page": {
+    "invoice": 0.0,
+    "notice": 5.3,
+    "bank": 2.2,
+    "medical": 1.2,
+    "rental": 1.0,
+    "water": 0.0,
+    "news": 0.0,
+    "bostenay_1872_p42": 1.4,
+    "masa_baarav_1922_p4": 1.5
+   }
+  },
+  "paddleocr-hebrew_0.1.2": {
+   "n": 9,
+   "pageCER": 7.289256198347108,
+   "wordF1": 86.19589977220956,
+   "words_found": 87.02851885924562,
+   "per_page": {
+    "invoice": 9.7,
+    "notice": 12.1,
+    "bank": 6.8,
+    "medical": 6.4,
+    "rental": 17.2,
+    "water": 6.7,
+    "news": 6.1,
+    "bostenay_1872_p42": 7.3,
+    "masa_baarav_1922_p4": 3.3
+   }
+  },
+  "surya_2.5": {
+   "n": 9,
+   "pageCER": 1.487603305785124,
+   "wordF1": 94.42413162705667,
+   "words_found": 95.03219871205152,
+   "per_page": {
+    "invoice": 1.4,
+    "notice": 5.3,
+    "bank": 0.5,
+    "medical": 0.0,
+    "rental": 2.5,
+    "water": 2.5,
+    "news": 0.3,
+    "bostenay_1872_p42": 1.8,
+    "masa_baarav_1922_p4": 0.4
+   }
+  },
+  "qwen3vl_4b": {
+   "n": 9,
+   "pageCER": 128.6611570247934,
+   "wordF1": 12.75115919629057,
+   "words_found": 15.179392824287028,
+   "per_page": {
+    "invoice": 20.6,
+    "notice": 366.0,
+    "bank": 526.1,
+    "medical": 39.9,
+    "rental": 34.4,
+    "water": 39.0,
+    "news": 16.9,
+    "bostenay_1872_p42": 123.0,
+    "masa_baarav_1922_p4": 91.9
+   }
+  },
+  "dots_ocr": {
+   "n": 9,
+   "pageCER": 4.2809917355371905,
+   "wordF1": 88.28911253430924,
+   "words_found": 88.77644894204232,
+   "per_page": {
+    "invoice": 3.1,
+    "notice": 4.0,
+    "bank": 0.8,
+    "medical": 0.0,
+    "rental": 4.4,
+    "water": 10.8,
+    "news": 0.3,
+    "bostenay_1872_p42": 5.6,
+    "masa_baarav_1922_p4": 4.3
+   }
+  },
+  "boro_heb4": {
+   "n": 9,
+   "pageCER": 6.578512396694215,
+   "wordF1": 86.78899082568807,
+   "words_found": 87.02851885924562,
+   "per_page": {
+    "invoice": 4.5,
+    "notice": 8.6,
+    "bank": 10.1,
+    "medical": 4.9,
+    "rental": 8.4,
+    "water": 0.0,
+    "news": 6.4,
+    "bostenay_1872_p42": 7.5,
+    "masa_baarav_1922_p4": 5.7
+   }
+  },
+  "gemma3_4b": {
+   "n": 9,
+   "pageCER": 76.4297520661157,
+   "wordF1": 27.11279751638496,
+   "words_found": 36.15455381784729,
+   "per_page": {
+    "invoice": 6.4,
+    "notice": 24.9,
+    "bank": 20.9,
+    "medical": 8.1,
+    "rental": 18.4,
+    "water": 6.0,
+    "news": 12.5,
+    "bostenay_1872_p42": 101.0,
+    "masa_baarav_1922_p4": 151.8
+   }
+  }
+ },
+ "lines_oldbooks": {
+  "ubuntu_heb_fast": {
+   "n": 1087,
+   "CER": 11.266408864688643,
+   "CER_bostenay": 6.584784751889583,
+   "CER_kol": 6.855591379602918,
+   "CER_selichot": 39.93154034229829,
+   "CER_masa": 2.3655913978494625
+  },
+  "best_heb": {
+   "n": 1087,
+   "CER": 11.23692926630482,
+   "CER_bostenay": 6.457443312520539,
+   "CER_kol": 6.3804513829967755,
+   "CER_selichot": 40.831295843520785,
+   "CER_masa": 2.074978204010462
+  },
+  "best_script_heb": {
+   "n": 1087,
+   "CER": 7.829434511939238,
+   "CER_bostenay": 5.67285573447256,
+   "CER_kol": 5.616833531308332,
+   "CER_selichot": 23.462102689486553,
+   "CER_masa": 2.3481546062191225
+  },
+  "heb_rivok_2.0": {
+   "n": 1087,
+   "CER": 2.641025196386148,
+   "CER_bostenay": 1.5034505422280644,
+   "CER_kol": 1.8326828440522653,
+   "CER_selichot": 8.704156479217604,
+   "CER_masa": 0.9241499564080209
+  },
+  "heb_rivok_lite_2.0": {
+   "n": 1087,
+   "CER": 4.66644701475714,
+   "CER_bostenay": 1.5856063095629314,
+   "CER_kol": 2.019344985576107,
+   "CER_selichot": 19.96088019559902,
+   "CER_masa": 0.8427782621331008
+  },
+  "paddleocr-hebrew_0.1.2": {
+   "n": 1087,
+   "CER": 9.596476320946122,
+   "CER_bostenay": 3.056194544857049,
+   "CER_kol": 3.1223485491260816,
+   "CER_selichot": 42.86552567237164,
+   "CER_masa": 1.2961348445219414
+  },
+  "boro_heb4": {
+   "n": 1087,
+   "CER": 10.838087641111901,
+   "CER_bostenay": 3.37660203746303,
+   "CER_kol": 4.9889699643645,
+   "CER_selichot": 46.826405867970664,
+   "CER_masa": 2.011043301365882
+  },
+  "surya_2.5": {
+   "n": 1087,
+   "CER": 12.624204484367143,
+   "CER_bostenay": 5.676963522839303,
+   "CER_kol": 5.701679959273714,
+   "CER_selichot": 47.4718826405868,
+   "CER_masa": 4.115082824760244
+  },
+  "dots_ocr": {
+   "n": 1087,
+   "CER": 84.06541002653164,
+   "CER_bostenay": 62.208347025961224,
+   "CER_kol": 119.71830985915493,
+   "CER_selichot": 140.85085574572128,
+   "CER_masa": 69.03225806451613
+  },
+  "qwen3vl_4b": {
+   "n": 1087,
+   "CER": 214.42419407980302,
+   "CER_bostenay": 143.96155110088728,
+   "CER_kol": 565.1959952486001,
+   "CER_selichot": 273.6919315403423,
+   "CER_masa": 158.7561755303691
+  },
+  "gemma3_4b": {
+   "n": 1087,
+   "CER": 74.34407893595991,
+   "CER_bostenay": 76.82796582320078,
+   "CER_kol": 33.734939759036145,
+   "CER_selichot": 71.83374083129584,
+   "CER_masa": 86.23074687590817
+  }
+ },
+ "lines_mixed_synth": {
+  "ubuntu_heb_fast": {
+   "n": 300,
+   "CER_heb_english": 43.91267842149454,
+   "CER_all": 17.063778580024067,
+   "CER_nums_only": 10.638297872340425,
+   "CER_heb_only": 5.124450951683748,
+   "CER_heb_nums": 4.194470924690181,
+   "CER_eng_only": 7.827102803738318,
+   "exact_all": 68.66666666666667
+  },
+  "best_heb": {
+   "n": 300,
+   "CER_heb_english": 41.813602015113354,
+   "CER_all": 15.812274368231048,
+   "CER_nums_only": 11.170212765957446,
+   "CER_heb_only": 3.953147877013177,
+   "CER_heb_nums": 2.3832221163012393,
+   "CER_eng_only": 7.593457943925234,
+   "exact_all": 71.66666666666667
+  },
+  "best_script_heb": {
+   "n": 300,
+   "CER_heb_english": 47.858942065491185,
+   "CER_all": 15.090252707581227,
+   "CER_nums_only": 7.180851063829787,
+   "CER_heb_only": 2.781844802342606,
+   "CER_heb_nums": 0.7626310772163966,
+   "CER_eng_only": 0.35046728971962615,
+   "exact_all": 73.66666666666667
+  },
+  "heb_rivok_2.0": {
+   "n": 300,
+   "CER_heb_english": 42.14945424013434,
+   "CER_all": 12.803850782190132,
+   "CER_nums_only": 2.127659574468085,
+   "CER_heb_only": 1.9033674963396778,
+   "CER_heb_nums": 0.0,
+   "CER_eng_only": 1.0514018691588785,
+   "exact_all": 82.66666666666667
+  },
+  "heb_rivok_lite_2.0": {
+   "n": 300,
+   "CER_heb_english": 39.042821158690174,
+   "CER_all": 12.972322503008424,
+   "CER_nums_only": 3.4574468085106385,
+   "CER_heb_only": 2.049780380673499,
+   "CER_heb_nums": 0.09532888465204957,
+   "CER_eng_only": 5.373831775700935,
+   "exact_all": 78.33333333333333
+  },
+  "paddleocr-hebrew_0.1.2": {
+   "n": 300,
+   "CER_heb_english": 6.633081444164568,
+   "CER_all": 3.104693140794224,
+   "CER_nums_only": 2.393617021276596,
+   "CER_heb_only": 2.4890190336749636,
+   "CER_heb_nums": 1.6205910390848428,
+   "CER_eng_only": 0.8177570093457944,
+   "exact_all": 85.33333333333333
+  },
+  "surya_2.5": {
+   "n": 300,
+   "CER_heb_english": 47.019311502938706,
+   "CER_all": 21.90132370637786,
+   "CER_nums_only": 18.351063829787233,
+   "CER_heb_only": 5.270863836017569,
+   "CER_heb_nums": 22.6882745471878,
+   "CER_eng_only": 0.8177570093457944,
+   "exact_all": 66.66666666666667
+  },
+  "boro_heb4": {
+   "n": 300,
+   "CER_heb_english": 43.99664147774979,
+   "CER_all": 21.395908543922985,
+   "CER_nums_only": 26.329787234042552,
+   "CER_heb_only": 9.224011713030746,
+   "CER_heb_nums": 6.768350810295519,
+   "CER_eng_only": 15.42056074766355,
+   "exact_all": 55.333333333333336
+  },
+  "dots_ocr": {
+   "n": 300,
+   "CER_heb_english": 144.3324937027708,
+   "CER_all": 104.21179302045728,
+   "CER_nums_only": 9.574468085106384,
+   "CER_heb_only": 230.30746705710104,
+   "CER_heb_nums": 94.66158245948522,
+   "CER_eng_only": 1.0514018691588785,
+   "exact_all": 45.0
+  },
+  "qwen3vl_4b": {
+   "n": 300,
+   "CER_heb_english": 56.92695214105793,
+   "CER_all": 37.90613718411552,
+   "CER_nums_only": 5.319148936170213,
+   "CER_heb_only": 29.575402635431917,
+   "CER_heb_nums": 61.96377502383222,
+   "CER_eng_only": 2.9205607476635516,
+   "exact_all": 37.666666666666664
+  },
+  "gemma3_4b": {
+   "n": 300,
+   "CER_heb_english": 53.65239294710327,
+   "CER_all": 31.91335740072202,
+   "CER_nums_only": 3.723404255319149,
+   "CER_heb_only": 16.691068814055637,
+   "CER_heb_nums": 53.19351763584366,
+   "CER_eng_only": 0.11682242990654206,
+   "exact_all": 44.333333333333336
+  }
+ }
+}
