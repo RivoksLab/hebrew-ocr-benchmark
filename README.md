@@ -48,6 +48,6 @@ Files ending `_cpu...` are the same model run on a CPU for timing. Some engines'
 ## Licences
 
 - **Code** (`scoring/`, `scripts/`): Apache-2.0, see `LICENSE`.
-- **Data** (`data/`): see `data/LICENSE.md`. In short: the book and real-page scans are public domain; their text comes from Hebrew Wikisource under CC BY-SA 4.0, so the data as a whole is shared under CC BY-SA 4.0. The synthetic lines and the 7 written pages are ours, under the same licence. Fonts used in the written pages: SIL Open Font License and Culmus (GPL with font exception).
+- **Data** (`data/`): see `data/LICENSE.md`. In short: the book and real-page scans are public domain; their text comes from Hebrew Wikisource under CC BY-SA 4.0, so the data as a whole is shared under CC BY-SA 4.0. The synthetic lines and the 7 written pages are ours, under the same licence. Fonts used in the written pages: SIL Open Font License, and Culmus under GPL-2.0, some with and some without the font exception (`data/LICENSE.md` names the font of each page).
 
 By [Rivok Labs](https://rivoklabs.com/?ref=github-bench). Questions or a result you'd like added: open an issue.
