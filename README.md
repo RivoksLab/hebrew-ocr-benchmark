@@ -4,7 +4,7 @@ The data behind [Hebrew OCR: 11 free engines, tested on a CPU](https://rivoklabs
 Everything needed to check our numbers, or to score your own engine the same way:
 
 - **`data/set-v1/`**: the frozen test set (1,396 images), with ground truth and a manifest giving each file's source, licence and SHA-256.
-- **`results/`**: every engine's raw output on every set, the published scores, and CPU timings.
+- **`results/`**: raw outputs (Surya's are not included, see below), the published scores of every engine, and CPU timings.
 - **`scoring/score.py`**: one standalone scorer. `python -I scoring/score.py --check` re-scores all 33 engine-set results and compares them with the published numbers (0 mismatches).
 - **`scripts/`**: the scripts that ran the engines, as used.
 
@@ -40,10 +40,10 @@ The mixed-lines scorer uses ICU's bidi implementation through ctypes when `libic
 | `best_heb`, `best_script_heb` | Google's tessdata_best `heb` and `script/Hebrew` |
 | `ubuntu_heb_fast` | Ubuntu's `tesseract-ocr-heb` (tessdata_fast) |
 | `boro_heb4` | boro11204's heb4 Tesseract model |
-| `surya_2.5` | Surya 2.5 |
+| `surya_2.5` | Surya 2.5 (scores and timings only) |
 | `dots_ocr`, `gemma3_4b`, `qwen3vl_4b` | dots.ocr, Gemma 3 4B, Qwen3-VL 4B Instruct |
 
-Files ending `_cpu...` are the same model run on a CPU for timing. Each engine's own licence applies to the engine, not to these output files.
+Files ending `_cpu...` are the same model run on a CPU for timing. Some engines' licences also cover their outputs: check the engine's own licence before you reuse its output files. Surya's model licence does, so its raw outputs are not included here.
 
 ## Licences
 
