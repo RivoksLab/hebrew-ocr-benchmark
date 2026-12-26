@@ -3,7 +3,7 @@
 (heb_rivok-release/eval/metrics.glot_cer, verbatim copy of their evaluation/metrics/utils.py), the same
 scorer as every other GlotOCR number in this folder. Mean CER over samples, per variant.
 
-    /mnt/data/micromamba-envs/bench-ocr/bin/python -I score_glot.py ENGINE [ENGINE ...]
+    python -I score_glot.py ENGINE [ENGINE ...]
 """
 import json, statistics, sys
 from pathlib import Path

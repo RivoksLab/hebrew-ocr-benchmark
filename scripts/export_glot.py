@@ -3,7 +3,7 @@
 index, so every engine reads identical inputs. Evaluation only (GlotOCR Open Evaluation License):
 keep local, never publish or train on these.
 
-    /mnt/data/micromamba-envs/bench-ocr/bin/python -I export_glot.py
+    python -I export_glot.py
 """
 import io, json
 from pathlib import Path

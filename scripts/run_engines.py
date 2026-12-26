@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Run the free local engines on public test set v1 and score each set with its existing scorer.
 
-    OMP_NUM_THREADS=6 /mnt/data/micromamba-envs/bench-ocr/bin/python -I run_engines.py [--engines a,b] [--sets x,y]
+    OMP_NUM_THREADS=6 python -I run_engines.py [--engines a,b] [--sets x,y]
 
 Engines (released files only; Tesseract 5.5.0):
   ubuntu_heb_fast   Ubuntu's heb (= tessdata_fast heb), +eng on mixed lines and pages

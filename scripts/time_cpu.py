@@ -2,7 +2,7 @@
 """CPU-only latency for the classic engines (Tesseract family, paddleocr-hebrew), one image at a time,
 ≤6 threads, so they line up with the VLM timings (which are per image, sequential, 6 threads).
 
-    OMP_NUM_THREADS=6 OMP_THREAD_LIMIT=6 /mnt/data/micromamba-envs/bench-ocr/bin/python -I time_cpu.py
+    OMP_NUM_THREADS=6 OMP_THREAD_LIMIT=6 python -I time_cpu.py
 
 Lines: the first 30 mixed lines + the first 30 old-book lines; pages: all 9. Median seconds per image,
 model loading excluded for paddleocr-hebrew (loaded once, as in normal use); Tesseract is timed per

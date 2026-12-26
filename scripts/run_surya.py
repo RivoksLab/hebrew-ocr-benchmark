@@ -3,7 +3,7 @@
 (no Docker, no vllm). Uses Surya's default path, full-page OCR (one model call per image; it returns
 HTML blocks in reading order); the text is the blocks' HTML with tags removed.
 
-    /mnt/data/micromamba-envs/surya/bin/python -I run_surya.py --sets glot,lines_mixed_synth,pages [--limit N]
+    python -I run_surya.py --sets glot,lines_mixed_synth,pages [--limit N]
 
 Outputs follow run_vlm.py: results/glotraw_surya_2.5.jsonl, results/preds_<set>_surya_2.5.jsonl (resumable).
 """
