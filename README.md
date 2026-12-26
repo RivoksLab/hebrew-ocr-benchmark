@@ -43,6 +43,9 @@ The mixed-lines scorer uses ICU's bidi implementation through ctypes when `libic
 | `surya_2.5` | Surya 2.5 (scores and timings only) |
 | `dots_ocr`, `gemma3_4b`, `qwen3vl_4b` | dots.ocr, Gemma 3 4B, Qwen3-VL 4B Instruct |
 
+paddleocr-hebrew was run as version 0.1.2 (`pip install "paddleocr-hebrew==0.1.2"`). The scripts use its 0.1 interface
+and don't work with version 2.
+
 Files ending `_cpu...` are the same model run on a CPU for timing. Some engines' licences also cover their outputs: check the engine's own licence before you reuse its output files. Surya's model licence does, so its raw outputs are not included here.
 
 ## Licences
