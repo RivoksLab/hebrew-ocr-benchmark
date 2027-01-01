@@ -21,7 +21,7 @@ Everything needed to check our numbers, or to score your own engine the same way
 
 The benchmark page also uses [GlotOCR-bench](https://huggingface.co/datasets/cis-lmu/GlotOCR-bench) (cis-lmu, LMU Munich), Hebrew script, clean and "old document". It isn't copied here: get it from its own page. Our engines' outputs on it are in `results/glotocr/` (ids and predictions only), with `scripts/export_glot.py` and `scripts/score_glot.py`.
 
-**Disclosure:** we built heb_rivok and paddleocr-hebrew, and three of the five test sets. The old-book lines were never used to train any of our models. We keep a separate private set for checking future models, so that this public one stays a fair comparison.
+**Disclosure:** we built heb_rivok and paddleocr-hebrew, and three of the five test sets. The old-book lines were not used to train heb_rivok or PaddleOCR Hebrew v2. We keep a separate private set for checking future models, so that this public one stays a fair comparison.
 
 ## Score your own engine
 
