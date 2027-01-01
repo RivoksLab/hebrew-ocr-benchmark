@@ -1,20 +1,4 @@
 {
- "surya_2.5": {
-  "plain": {
-   "n": 100,
-   "CER": 18.7,
-   "CER_nomarks": 14.4,
-   "median": 2.9,
-   "sec_per_line": 8.24
-  },
-  "old": {
-   "n": 100,
-   "CER": 23.0,
-   "CER_nomarks": 18.4,
-   "median": 10.0,
-   "sec_per_line": 28.54
-  }
- },
  "qwen3vl_4b": {
   "plain": {
    "n": 100,

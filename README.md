@@ -4,7 +4,7 @@ The data behind [Hebrew OCR: free engines, tested on a CPU](https://rivoklabs.co
 Everything needed to check our numbers, or to score your own engine the same way:
 
 - **`data/set-v1/`**: the frozen test set (1,396 images), with ground truth and a manifest giving each file's source, licence and SHA-256.
-- **`results/`**: raw outputs (Surya's are not included, see below), the published scores of every engine, and CPU timings.
+- **`results/`**: raw outputs, the published scores of every engine, and CPU timings.
 - **`scoring/score.py`**: one standalone scorer. `python -I scoring/score.py --check` re-scores all 36 engine-set results and compares them with the published numbers (0 mismatches).
 - **`scripts/`**: the scripts that ran the engines, as used.
 
@@ -29,6 +29,12 @@ python -I scoring/score.py lines_oldbooks my_predictions.jsonl
 
 Predictions are JSON lines, one per image: `{"id": "...", "pred": "..."}`, with ids from `data/set-v1/<set>.jsonl`. For `pages`, put the page text in `pred` with one line per newline. The scorer prints character error rate (CER, in %) overall and per book or slice; for pages it also prints word F1 and the share of words found.
 
+`pages_modern` in place of `pages` scores only the seven modern pages, without the two old-book pages:
+
+```bash
+python -I scoring/score.py pages_modern results/set-v1/preds_pages_paddleocr-hebrew_2.0.0.jsonl
+```
+
 The mixed-lines scorer uses ICU's bidi implementation through ctypes when `libicuuc` is installed (it is on most Linux systems); see `scoring/hmb/bidi.py`.
 
 ## Engines in `results/`
@@ -40,7 +46,6 @@ The mixed-lines scorer uses ICU's bidi implementation through ctypes when `libic
 | `best_heb`, `best_script_heb` | Google's tessdata_best `heb` and `script/Hebrew` |
 | `ubuntu_heb_fast` | Ubuntu's `tesseract-ocr-heb` (tessdata_fast) |
 | `boro_heb4` | boro11204's heb4 Tesseract model |
-| `surya_2.5` | Surya 2.5 (scores and timings only) |
 | `dots_ocr`, `gemma3_4b`, `qwen3vl_4b` | dots.ocr, Gemma 3 4B, Qwen3-VL 4B Instruct |
 
 paddleocr-hebrew was run twice, as v1 (package version 0.1.2) and v2 (2.0.0). v2 was added in January 2027, with `scripts/run_paddle_v2.py`; it isn't made for old
@@ -55,7 +60,9 @@ its larger float file (`tessdata_best`). 2.2 has no GlotOCR-bench output here.
 that is a run of 30 November 2026 on one thread, which made its pages take longer than they normally do. Until January 2027
 this file held a still older run, on a Xeon E5-1630 v4. The vision models were timed separately, with 6 threads.
 
-Files ending `_cpu...` are the same model run on a CPU for timing. Some engines' licences also cover their outputs: check the engine's own licence before you reuse its output files. Surya's model licence does, so its raw outputs are not included here.
+Files ending `_cpu...` are the same model run on a CPU for timing. Some engines' licences also cover their outputs: check the engine's own licence before you reuse its output files.
+
+Surya 2.5 was removed in January 2027 because of its model licence, not because of its results.
 
 ## Licences
 

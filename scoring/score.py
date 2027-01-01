@@ -3,9 +3,9 @@
     python -I scoring/score.py SET PREDICTIONS.jsonl
     python -I scoring/score.py --check          # re-score every file in results/set-v1, compare with scores_set_v1.json
 
-SET is one of: lines_oldbooks, lines_mixed_synth, pages.
+SET is one of: lines_oldbooks, lines_mixed_synth, pages, pages_modern (pages without the two old-book pages).
 PREDICTIONS.jsonl has one {"id": ..., "pred": ...} per line, ids as in data/set-v1/<SET>.jsonl.
-For pages, "pred" is the page text with one line per newline.
+For pages and pages_modern, "pred" is the page text with one line per newline.
 
 Needs Python 3.9+ and python-bidi (pip install python-bidi). The mixed-lines scorer also uses ICU's
 libicuuc through ctypes when it is installed (it is on most Linux systems); see hmb/bidi.py.
@@ -113,11 +113,15 @@ def score_pages(rows, P):
             "words_found": 100 * rec, "per_page": per}
 
 
-SCORERS = {"lines_oldbooks": score_oldbooks, "lines_mixed_synth": score_mixed, "pages": score_pages}
+SCORERS = {"lines_oldbooks": score_oldbooks, "lines_mixed_synth": score_mixed, "pages": score_pages, "pages_modern": score_pages}
+OLD_PAGES = {"bostenay_1872_p42", "masa_baarav_1922_p4"}
 
 
 def score(set_name, preds_path):
-    rows = [json.loads(l) for l in open(SET / f"{set_name}.jsonl", encoding="utf-8")]
+    data = "pages" if set_name == "pages_modern" else set_name
+    rows = [json.loads(l) for l in open(SET / f"{data}.jsonl", encoding="utf-8")]
+    if set_name == "pages_modern":
+        rows = [r for r in rows if r["id"] not in OLD_PAGES]
     P = {x["id"]: x["pred"] for x in map(json.loads, open(preds_path, encoding="utf-8"))}
     missing = [r["id"] for r in rows if r["id"] not in P]
     if missing:
