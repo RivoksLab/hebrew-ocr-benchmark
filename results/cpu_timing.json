@@ -118,5 +118,13 @@
   "n_pages": 9,
   "threads": "default",
   "date": "2027-01-01"
+ },
+ "heb_rivok_lite_2.2": {
+  "sec_per_line_median": 0.064,
+  "sec_per_page_median": 0.31,
+  "n_lines": 60,
+  "n_pages": 9,
+  "threads": "default",
+  "date": "2027-01-01"
  }
 }

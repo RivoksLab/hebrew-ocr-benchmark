@@ -8,7 +8,7 @@ Everything needed to check our numbers, or to score your own engine the same way
 
 - **`data/set-v1/`**: the frozen test set (1,396 images), with ground truth and a manifest giving each file's source, licence and SHA-256.
 - **`results/`**: raw outputs, the published scores of every engine, and CPU timings.
-- **`scoring/score.py`**: one standalone scorer. `python -I scoring/score.py --check` re-scores all 36 engine-set results and compares them with the published numbers (0 mismatches).
+- **`scoring/score.py`**: one standalone scorer. `python -I scoring/score.py --check` re-scores all 39 engine-set results and compares them with the published numbers (0 mismatches).
 - **`scripts/`**: the scripts that ran the engines, as used.
 
 ## The test sets
@@ -44,7 +44,7 @@ The mixed-lines scorer uses ICU's bidi implementation through ctypes when `libic
 
 | File name | Engine |
 |---|---|
-| `heb_rivok_2.2`, `heb_rivok_2.0`, `heb_rivok_lite_2.0` | [tesseract-heb-rivok](https://github.com/RivoksLab/tesseract-heb-rivok) (ours) |
+| `heb_rivok_2.2`, `heb_rivok_lite_2.2`, `heb_rivok_2.0`, `heb_rivok_lite_2.0` | [tesseract-heb-rivok](https://github.com/RivoksLab/tesseract-heb-rivok) (ours) |
 | `paddleocr-hebrew_2.0.0`, `paddleocr-hebrew_0.1.2` | [paddleocr-hebrew](https://github.com/RivoksLab/paddleocr-hebrew) (ours) |
 | `best_heb`, `best_script_heb` | Google's tessdata_best `heb` and `script/Hebrew` |
 | `ubuntu_heb_fast` | Ubuntu's `tesseract-ocr-heb` (tessdata_fast) |
@@ -55,11 +55,11 @@ paddleocr-hebrew was run twice, as v1 (package version 0.1.2) and v2 (2.0.0). v2
 books, and its `lines_oldbooks` result is here for comparison. The other scripts use the interface of v1
 (`pip install "paddleocr-hebrew==0.1.2"`) and don't work with v2.
 
-heb_rivok 2.2 was added in January 2027 too. It was run with its small int8 file (`tessdata`); 2.0 was run with
-its larger float file (`tessdata_best`). 2.2 has no GlotOCR-bench output here.
+heb_rivok 2.2 and heb_rivok_lite 2.2 were added in January 2027 too. Both were run with their small int8 files (`tessdata`); the 2.0 rows are
+from the larger float files (`tessdata_best`). So a difference between 2.0 and 2.2 here can also come from the file type.
 
 `cpu_timing.json` was measured on 1 January 2027 on an Intel Core i7-10700T, every engine with its default settings
-(`scripts/time_default.py`; mean of two runs). Each engine except heb_rivok 2.2 also has an `earlier` entry with its thread count. For Tesseract
+(`scripts/time_default.py`; mean of two runs). Each engine except the two 2.2 models also has an `earlier` entry with its thread count. For Tesseract
 that is a run of 30 November 2026 on one thread, which made its pages take longer than they normally do. Until January 2027
 this file held a still older run, on a Xeon E5-1630 v4. The vision models were timed separately, with 6 threads.
 

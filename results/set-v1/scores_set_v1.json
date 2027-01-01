@@ -203,6 +203,23 @@
     "bostenay_1872_p42": 1.2,
     "masa_baarav_1922_p4": 0.8
    }
+  },
+  "heb_rivok_lite_2.2": {
+   "n": 9,
+   "pageCER": 1.5537190082644627,
+   "wordF1": 96.10270518110958,
+   "words_found": 96.41214351425943,
+   "per_page": {
+    "invoice": 0.0,
+    "notice": 5.8,
+    "bank": 2.7,
+    "medical": 1.2,
+    "rental": 1.7,
+    "water": 0.0,
+    "news": 0.0,
+    "bostenay_1872_p42": 1.5,
+    "masa_baarav_1922_p4": 1.3
+   }
   }
  },
  "lines_oldbooks": {
@@ -301,6 +318,14 @@
    "CER_kol": 1.8666214152384184,
    "CER_selichot": 9.525672371638143,
    "CER_masa": 0.947399011915141
+  },
+  "heb_rivok_lite_2.2": {
+   "n": 1087,
+   "CER": 4.7496835278408795,
+   "CER_bostenay": 1.6143608281301347,
+   "CER_kol": 2.002375699983031,
+   "CER_selichot": 20.2640586797066,
+   "CER_masa": 0.9067131647776809
   }
  },
  "lines_mixed_synth": {
@@ -423,6 +448,16 @@
    "CER_heb_nums": 0.09532888465204957,
    "CER_eng_only": 1.2850467289719627,
    "exact_all": 82.0
+  },
+  "heb_rivok_lite_2.2": {
+   "n": 300,
+   "CER_heb_english": 39.37867338371117,
+   "CER_all": 13.381468110709989,
+   "CER_nums_only": 3.9893617021276597,
+   "CER_heb_only": 1.9033674963396778,
+   "CER_heb_nums": 0.2859866539561487,
+   "CER_eng_only": 6.542056074766355,
+   "exact_all": 77.66666666666667
   }
  }
 }
