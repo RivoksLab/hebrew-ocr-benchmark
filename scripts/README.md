@@ -10,4 +10,5 @@ won't run unchanged. To score your own engine, use `../scoring/score.py` instead
 - `run_surya.py`, `run_vlm.py`: Surya and the vision models (dots.ocr, Gemma 3, Qwen3-VL via llama.cpp's server).
 - `export_glot.py`, `score_glot.py`, `glot_paddle.py`: GlotOCR-bench.
 - `run_paddle_v2.py`: paddleocr-hebrew 2.0.0 on the three sets and GlotOCR-bench, and its timing. This one runs on its own.
-- `time_cpu.py`: CPU timings of the other engines (`../results/cpu_timing.json`).
+- `time_default.py`: CPU timings with default settings (`../results/cpu_timing.json`).
+- `time_cpu.py`: the earlier CPU timings. Its Tesseract runs used one thread.

@@ -47,9 +47,10 @@ paddleocr-hebrew was run twice, as v1 (package version 0.1.2) and v2 (2.0.0). v2
 books, and its `lines_oldbooks` result is here for comparison. The other scripts use the interface of v1
 (`pip install "paddleocr-hebrew==0.1.2"`) and don't work with v2.
 
-`cpu_timing.json` was measured on an Intel Core i7-10700T with 6 threads, like the timings on the benchmark page:
-v2 on 1 January 2027, the other engines on 30 November 2026, on the same computer. Until January
-2027 this file held an earlier run on an older processor (Xeon E5-1630 v4), with longer times.
+`cpu_timing.json` was measured on 1 January 2027 on an Intel Core i7-10700T, every engine with its default settings
+(`scripts/time_default.py`; mean of two runs). Each engine also has an `earlier` entry with its thread count. For Tesseract
+that is a run of 30 November 2026 on one thread, which made its pages take longer than they normally do. Until January 2027
+this file held a still older run, on a Xeon E5-1630 v4. The vision models were timed separately, with 6 threads.
 
 Files ending `_cpu...` are the same model run on a CPU for timing. Some engines' licences also cover their outputs: check the engine's own licence before you reuse its output files. Surya's model licence does, so its raw outputs are not included here.
 

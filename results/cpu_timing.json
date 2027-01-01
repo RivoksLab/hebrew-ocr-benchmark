@@ -1,50 +1,114 @@
 {
  "ubuntu_heb_fast": {
-  "sec_per_line_median": 0.057,
-  "sec_per_page_median": 0.36,
+  "sec_per_line_median": 0.061,
+  "sec_per_page_median": 0.32,
   "n_lines": 60,
-  "n_pages": 9
+  "n_pages": 9,
+  "threads": "default",
+  "date": "2027-01-01",
+  "earlier": {
+   "sec_per_line_median": 0.057,
+   "sec_per_page_median": 0.36,
+   "threads": "1",
+   "date": "2026-11-30"
+  }
  },
  "best_heb": {
   "sec_per_line_median": 0.069,
-  "sec_per_page_median": 0.51,
+  "sec_per_page_median": 0.36,
   "n_lines": 60,
-  "n_pages": 9
+  "n_pages": 9,
+  "threads": "default",
+  "date": "2027-01-01",
+  "earlier": {
+   "sec_per_line_median": 0.069,
+   "sec_per_page_median": 0.51,
+   "threads": "1",
+   "date": "2026-11-30"
+  }
  },
  "best_script_heb": {
-  "sec_per_line_median": 0.126,
-  "sec_per_page_median": 0.64,
+  "sec_per_line_median": 0.116,
+  "sec_per_page_median": 0.41,
   "n_lines": 60,
-  "n_pages": 9
+  "n_pages": 9,
+  "threads": "default",
+  "date": "2027-01-01",
+  "earlier": {
+   "sec_per_line_median": 0.126,
+   "sec_per_page_median": 0.64,
+   "threads": "1",
+   "date": "2026-11-30"
+  }
  },
  "heb_rivok_2.0": {
-  "sec_per_line_median": 0.127,
-  "sec_per_page_median": 0.64,
+  "sec_per_line_median": 0.117,
+  "sec_per_page_median": 0.41,
   "n_lines": 60,
-  "n_pages": 9
+  "n_pages": 9,
+  "threads": "default",
+  "date": "2027-01-01",
+  "earlier": {
+   "sec_per_line_median": 0.127,
+   "sec_per_page_median": 0.64,
+   "threads": "1",
+   "date": "2026-11-30"
+  }
  },
  "heb_rivok_lite_2.0": {
   "sec_per_line_median": 0.072,
-  "sec_per_page_median": 0.42,
+  "sec_per_page_median": 0.33,
   "n_lines": 60,
-  "n_pages": 9
+  "n_pages": 9,
+  "threads": "default",
+  "date": "2027-01-01",
+  "earlier": {
+   "sec_per_line_median": 0.072,
+   "sec_per_page_median": 0.42,
+   "threads": "1",
+   "date": "2026-11-30"
+  }
  },
  "paddleocr-hebrew_0.1.2": {
-  "sec_per_line_median": 0.156,
-  "sec_per_page_median": 1.93,
+  "sec_per_line_median": 0.199,
+  "sec_per_page_median": 1.78,
   "n_lines": 60,
-  "n_pages": 9
+  "n_pages": 9,
+  "threads": "default",
+  "date": "2027-01-01",
+  "earlier": {
+   "sec_per_line_median": 0.156,
+   "sec_per_page_median": 1.93,
+   "threads": "6 for lines, all cores for pages",
+   "date": "2026-11-30"
+  }
  },
  "boro_heb4": {
   "sec_per_line_median": 0.069,
-  "sec_per_page_median": 0.5,
+  "sec_per_page_median": 0.4,
   "n_lines": 60,
-  "n_pages": 9
+  "n_pages": 9,
+  "threads": "default",
+  "date": "2027-01-01",
+  "earlier": {
+   "sec_per_line_median": 0.069,
+   "sec_per_page_median": 0.5,
+   "threads": "1",
+   "date": "2026-11-30"
+  }
  },
  "paddleocr-hebrew_2.0.0": {
   "sec_per_line_median": 0.002,
   "sec_per_page_median": 0.43,
   "n_lines": 60,
-  "n_pages": 9
+  "n_pages": 9,
+  "threads": "default",
+  "date": "2027-01-01",
+  "earlier": {
+   "sec_per_line_median": 0.002,
+   "sec_per_page_median": 0.43,
+   "threads": "6",
+   "date": "2027-01-01"
+  }
  }
 }
