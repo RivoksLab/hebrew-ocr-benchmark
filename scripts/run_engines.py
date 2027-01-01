@@ -9,6 +9,7 @@ Engines (released files only; Tesseract 5.5.0):
   best_script_heb   Google tessdata_best script/Hebrew (float; includes Latin), alone
   heb_rivok_2.0     heb_rivok 2.0 float (heb_rivok-release/tessdata_best), alone
   heb_rivok_lite_2.0 heb_rivok_lite 2.0 float, +eng on mixed lines and pages
+  heb_rivok_2.2     heb_rivok 2.2 int8 (heb_rivok-release-2.2/tessdata), alone; added 2027-01-01
   paddleocr-hebrew_0.1.2  PyPI 0.1.2 + Rivok/paddleocr-hebrew models: lines = recognition only
                     (Plan E cascade, as the package runs it); pages = HebrewOCR default pipeline
 Tesseract modes: old-book lines --psm 13 (as the published release numbers); mixed lines --psm 7
@@ -41,6 +42,7 @@ ENGINES = {  # name: (tessdata dir, lang for heb-only lines, lang for mixed line
     "best_script_heb": (MODELS / "google_best", "Hebrew", "Hebrew"),
     "heb_rivok_2.0": (MODELS / "rivok_best", "heb_rivok", "heb_rivok"),
     "heb_rivok_lite_2.0": (MODELS / "rivok_best", "heb_rivok_lite", "heb_rivok_lite+eng"),
+    "heb_rivok_2.2": (ROOT / "heb_rivok-release-2.2/tessdata", "heb_rivok", "heb_rivok"),
     "paddleocr-hebrew_0.1.2": None,
     # boro11204/hebrew-ocr-offline @9687c86 (Apache-2.0): heb4 = tessdata_best heb fine-tuned on Vilna Shas 1925
     # and Prague 1815 square-script lines (Nov 2026). Added 2026-11-25. heb_rashi7 is Rashi-script only: not run.
