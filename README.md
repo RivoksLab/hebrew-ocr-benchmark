@@ -1,6 +1,9 @@
 # Hebrew OCR benchmark: test set, predictions and scorer
 
 The data behind [Hebrew OCR: free engines, tested on a CPU](https://rivoklabs.com/research/hebrew-ocr-benchmark?ref=github-bench).
+
+**Which one to use:** for most documents (invoices, receipts, letters, forms, PDFs, phone photos), [PaddleOCR Hebrew v2](https://github.com/RivoksLab/paddleocr-hebrew). For old books and text with vowel points, [heb_rivok](https://github.com/RivoksLab/tesseract-heb-rivok), our Tesseract model. We built both.
+
 Everything needed to check our numbers, or to score your own engine the same way:
 
 - **`data/set-v1/`**: the frozen test set (1,396 images), with ground truth and a manifest giving each file's source, licence and SHA-256.
