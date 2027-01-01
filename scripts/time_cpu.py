@@ -12,6 +12,7 @@ Writes results/cpu_timing.json.
 import json, os, statistics, sys, time
 from pathlib import Path
 
+# No effect on Tesseract: run_engines.tess() sets OMP_THREAD_LIMIT=1, so its times here are on one thread. Use time_default.py.
 os.environ.setdefault("OMP_THREAD_LIMIT", "6")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run_engines as R  # noqa: E402
