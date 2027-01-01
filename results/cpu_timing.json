@@ -1,43 +1,49 @@
 {
  "ubuntu_heb_fast": {
-  "sec_per_line_median": 0.092,
-  "sec_per_page_median": 0.46,
+  "sec_per_line_median": 0.057,
+  "sec_per_page_median": 0.36,
   "n_lines": 60,
   "n_pages": 9
  },
  "best_heb": {
-  "sec_per_line_median": 0.096,
-  "sec_per_page_median": 0.62,
+  "sec_per_line_median": 0.069,
+  "sec_per_page_median": 0.51,
   "n_lines": 60,
   "n_pages": 9
  },
  "best_script_heb": {
-  "sec_per_line_median": 0.173,
-  "sec_per_page_median": 0.85,
+  "sec_per_line_median": 0.126,
+  "sec_per_page_median": 0.64,
   "n_lines": 60,
   "n_pages": 9
  },
  "heb_rivok_2.0": {
-  "sec_per_line_median": 0.173,
-  "sec_per_page_median": 0.82,
+  "sec_per_line_median": 0.127,
+  "sec_per_page_median": 0.64,
   "n_lines": 60,
   "n_pages": 9
  },
  "heb_rivok_lite_2.0": {
-  "sec_per_line_median": 0.105,
-  "sec_per_page_median": 0.55,
+  "sec_per_line_median": 0.072,
+  "sec_per_page_median": 0.42,
   "n_lines": 60,
   "n_pages": 9
  },
  "paddleocr-hebrew_0.1.2": {
-  "sec_per_line_median": 0.282,
-  "sec_per_page_median": 3.3,
+  "sec_per_line_median": 0.156,
+  "sec_per_page_median": 1.93,
   "n_lines": 60,
   "n_pages": 9
  },
  "boro_heb4": {
-  "sec_per_line_median": 0.097,
-  "sec_per_page_median": 0.66,
+  "sec_per_line_median": 0.069,
+  "sec_per_page_median": 0.5,
+  "n_lines": 60,
+  "n_pages": 9
+ },
+ "paddleocr-hebrew_2.0.0": {
+  "sec_per_line_median": 0.002,
+  "sec_per_page_median": 0.43,
   "n_lines": 60,
   "n_pages": 9
  }
