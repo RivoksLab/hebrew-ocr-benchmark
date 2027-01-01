@@ -2,7 +2,7 @@
 
 The data behind [Hebrew OCR: free engines, tested on a CPU](https://rivoklabs.com/research/hebrew-ocr-benchmark?ref=github-bench).
 
-**Which one to use:** for most documents (invoices, receipts, letters, forms, PDFs, phone photos), [PaddleOCR Hebrew v2](https://github.com/RivoksLab/paddleocr-hebrew). For old books and text with vowel points, [heb_rivok](https://github.com/RivoksLab/tesseract-heb-rivok), our Tesseract model. We built both.
+**Which one to use:** for most documents (invoices, receipts, letters, forms, PDFs, phone photos), [PaddleOCR Hebrew v2](https://github.com/RivoksLab/paddleocr-hebrew). For old books and text with vowel points, [heb_rivok 2.2](https://github.com/RivoksLab/tesseract-heb-rivok) (CC BY-SA 4.0), our Tesseract model. This is our own advice: we built both, and most of the test sets.
 
 Everything needed to check our numbers, or to score your own engine the same way:
 
