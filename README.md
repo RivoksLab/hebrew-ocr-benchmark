@@ -1,6 +1,6 @@
 # Hebrew OCR benchmark: test set, predictions and scorer
 
-The data behind [Hebrew OCR: 11 free engines, tested on a CPU](https://rivoklabs.com/research/hebrew-ocr-benchmark?ref=github-bench).
+The data behind [Hebrew OCR: free engines, tested on a CPU](https://rivoklabs.com/research/hebrew-ocr-benchmark?ref=github-bench).
 Everything needed to check our numbers, or to score your own engine the same way:
 
 - **`data/set-v1/`**: the frozen test set (1,396 images), with ground truth and a manifest giving each file's source, licence and SHA-256.
@@ -43,11 +43,12 @@ The mixed-lines scorer uses ICU's bidi implementation through ctypes when `libic
 | `surya_2.5` | Surya 2.5 (scores and timings only) |
 | `dots_ocr`, `gemma3_4b`, `qwen3vl_4b` | dots.ocr, Gemma 3 4B, Qwen3-VL 4B Instruct |
 
-paddleocr-hebrew was run twice. Version 2.0.0 was added in January 2027, with `scripts/run_paddle_v2.py`; it isn't made for old
-books, and its `lines_oldbooks` result is here for comparison. The other scripts use the interface of version 0.1
-(`pip install "paddleocr-hebrew==0.1.2"`) and don't work with version 2.
+paddleocr-hebrew was run twice, as v1 (package version 0.1.2) and v2 (2.0.0). v2 was added in January 2027, with `scripts/run_paddle_v2.py`; it isn't made for old
+books, and its `lines_oldbooks` result is here for comparison. The other scripts use the interface of v1
+(`pip install "paddleocr-hebrew==0.1.2"`) and don't work with v2.
 
-`cpu_timing.json` was measured on an Intel Core i7-10700T with 6 threads, like the timings on the benchmark page. Until January
+`cpu_timing.json` was measured on an Intel Core i7-10700T with 6 threads, like the timings on the benchmark page:
+v2 on 1 January 2027, the other engines on 30 November 2026, on the same computer. Until January
 2027 this file held an earlier run on an older processor (Xeon E5-1630 v4), with longer times.
 
 Files ending `_cpu...` are the same model run on a CPU for timing. Some engines' licences also cover their outputs: check the engine's own licence before you reuse its output files. Surya's model licence does, so its raw outputs are not included here.
